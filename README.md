@@ -1,6 +1,6 @@
 # Neural Network from Scratch — MNIST
 
-A fully connected network implemented in pure NumPy and trained on MNIST to **97.x% test accuracy**. Every gradient was derived by hand and verified against numerical gradients.
+A fully connected network implemented in pure NumPy and trained on MNIST to **97.90% test accuracy**. Every gradient was derived by hand and verified against numerical gradients.
 
 
 
@@ -21,7 +21,7 @@ Input (784) → Linear → ReLU → Linear → ReLU → Linear → Softmax → O
 
 | Metric | Value |
 |---|---|
-| Test accuracy | **97.x%** |
+| Test accuracy | **97.90%** |
 | Training epochs | 20 |
 | Batch size | 64 |
 | Initial learning rate | 0.1 (×0.5 every 5 epochs) |
